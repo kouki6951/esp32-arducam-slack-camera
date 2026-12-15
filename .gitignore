@@ -1,0 +1,22 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+**/secrets.h
+
+# Arduino build output
+**/build/
+**/target/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.a
+*.d
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
